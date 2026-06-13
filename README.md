@@ -104,3 +104,11 @@ Check out the `examples/` directory for Jupyter Notebooks demonstrating programm
 - **LIME Integration:** Compare the stability of SHAP vs. LIME.
 - **Categorical Perturbations:** Implement random category swapping for mixed-type datasets.
 - **Time-Series Drift:** Measure explanation stability across temporal batches.
+
+  # Explainable AI Stability Analyzer (XAI-SA)
+
+🚀 Live Demo:
+https://explainable-ai-stability-analyzer-jfyamujryvqv8u465msxzv.streamlit.app
+
+📂 GitHub Repository:
+https://github.com/datlavenkatareddy/Explainable-AI-Stability-Analyzer
